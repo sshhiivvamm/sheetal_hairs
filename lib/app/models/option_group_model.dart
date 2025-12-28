@@ -1,0 +1,54 @@
+/*
+ * File name: option_group_model.dart
+ * Last modified: 2022.02.07 at 17:15:26
+ * Author: SmarterVision - https://codecanyon.net/user/smartervision
+ * Copyright (c) 2022
+ */
+
+import 'option_model.dart';
+import 'parents/model.dart';
+
+class OptionGroup extends Model {
+  String id = '';
+  String name = '';
+  bool allowMultiple = false;
+  List<Option> options = [];
+
+  OptionGroup({String? id, String? name, List<Option>? options}) {
+    this.id = id ?? '';
+    this.name = name ?? '';
+    this.options = options ?? [];
+  }
+
+  OptionGroup.fromJson(Map<String, dynamic> json, {eServiceId}) {
+    super.fromJson(json);
+    name = transStringFromJson(json, 'name');
+    allowMultiple = boolFromJson(json, 'allow_multiple');
+    options = listFromJson(json, 'options', (v) => Option.fromJson(v));
+    if (eServiceId != null) {
+      options.removeWhere((element) => element.eServiceId != eServiceId);
+    }
+  }
+
+  Map<String, dynamic> toJson() {
+    var map = new Map<String, dynamic>();
+    map["id"] = id;
+    map["name"] = name;
+    map["allow_multiple"] = allowMultiple;
+    return map;
+  }
+
+  @override
+  bool operator ==(dynamic other) =>
+      identical(this, other) ||
+      super == other &&
+          other is OptionGroup &&
+          runtimeType == other.runtimeType &&
+          id == other.id &&
+          name == other.name &&
+          allowMultiple == other.allowMultiple &&
+          options == other.options;
+
+  @override
+  int get hashCode => super.hashCode ^ id.hashCode ^ name.hashCode ^ allowMultiple.hashCode ^ options.hashCode;
+}

@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "210496126416",
+    "project_id": "sheetalshairandbeauty",
+    "storage_bucket": "sheetalshairandbeauty.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210496126416:android:5286cee1e37b309539cdd5",
+        "android_client_info": {
+          "package_name": "com.sheetalshairandbeauty.customer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "210496126416-d36ght85vqvcro8gctb922jh9mk4j3l7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sheetalshairandbeauty.customer",
+            "certificate_hash": "fd09650475b6dca09aa1defb7f6e0d445e68e467"
+          }
+        },
+        {
+          "client_id": "210496126416-g7fct8sprf6bsepssv25jld9476pbmg3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sheetalshairandbeauty.customer",
+            "certificate_hash": "c14e2bdcdb55046311f2a484bf1781303874f5e2"
+          }
+        },
+        {
+          "client_id": "210496126416-jdtl5bvh3ifarq4cdui4c8mgkct1p1ce.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuV-niGer-LzcqpmxooiKIRlEGQwF9SGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "210496126416-jdtl5bvh3ifarq4cdui4c8mgkct1p1ce.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
