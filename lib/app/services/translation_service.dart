@@ -14,7 +14,7 @@ import 'settings_service.dart';
 
 class TranslationService extends GetxService {
   final translations = Map<String, Map<String, String>>().obs;
-
+  
   static List<String> languages = [];
 
   late SettingRepository _settingsRepo = Get.find<SettingRepository>();
